@@ -1,3 +1,3 @@
 First of all, thank you for showing your interest in my project! This project has been a journey for me, helping me learn more about C# and its principles. It started off as a small 150 line console application, with the sole purpose of controlling GPIO pins on raspberry pi, and by that, controlling the connected relay boards, which inturn, is connected to Lights so that i can turn them ON and OFF through a console application. and here i am, with over 5000 LoC, still going, implementing ideas i get everyday when i think about it.
 
-For setting up the assistant on your System, Follow this Setting Up [Setting Up](https://github.com/SynergYFTW/HomeAssistant/wiki/Getting-Started) Guide.
+For setting up the assistant on your System, Follow this [Getting Started](https://github.com/SynergYFTW/HomeAssistant/wiki/Getting-Started) Guide.
